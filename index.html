@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>5 макетов</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fff;
+            font-family: Arial, sans-serif;
+            padding: 40px 20px;
+        }
+
+        .layout {
+            max-width: 800px;
+            margin: 0 auto 60px;
+        }
+
+        .layout h2 {
+            font-size: 16px;
+            color: #333;
+            margin-bottom: 12px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            grid-template-rows: repeat(3, 1fr);
+            gap: 10px;
+            height: 500px;
+        }
+
+        .grid > div {
+            background: #e48fbf;
+            border-radius: 8px;
+        }
+        .grid-5 {
+            grid-template-areas:
+                "a a b"
+                "a a c"
+                "d e e";
+        }
+        .grid-5 .a { grid-area: a; }
+        .grid-5 .b { grid-area: b; }
+        .grid-5 .c { grid-area: c; }
+        .grid-5 .d { grid-area: d; }
+        .grid-5 .e { grid-area: e; }
+        .grid-4 {
+            grid-template-areas:
+                "a b b"
+                "c b b"
+                "d e f";
+        }
+        .grid-4 .a { grid-area: a; }
+        .grid-4 .b { grid-area: b; }
+        .grid-4 .c { grid-area: c; }
+        .grid-4 .d { grid-area: d; }
+        .grid-4 .e { grid-area: e; }
+        .grid-4 .f { grid-area: f; }
+        .grid-3 {
+            grid-template-areas:
+                "a a b"
+                "c d d"
+                "e e f";
+        }
+        .grid-3 .a { grid-area: a; }
+        .grid-3 .b { grid-area: b; }
+        .grid-3 .c { grid-area: c; }
+        .grid-3 .d { grid-area: d; }
+        .grid-3 .e { grid-area: e; }
+        .grid-3 .f { grid-area: f; }
+        .grid-2 {
+            grid-template-areas:
+                "a b b"
+                "a c d"
+                "e e e";
+        }
+        .grid-2 .a { grid-area: a; }
+        .grid-2 .b { grid-area: b; }
+        .grid-2 .c { grid-area: c; }
+        .grid-2 .d { grid-area: d; }
+        .grid-2 .e { grid-area: e; }
+        .grid-1 {
+            grid-template-areas:
+                "a b b"
+                "c c d"
+                "e e e";
+        }
+        .grid-1 .a { grid-area: a; }
+        .grid-1 .b { grid-area: b; }
+        .grid-1 .c { grid-area: c; }
+        .grid-1 .d { grid-area: d; }
+        .grid-1 .e { grid-area: e; }
+    </style>
+</head>
+<body>
+
+    <!-- Макет 5 -->
+    <div class="layout">
+        <h2>Макет 5</h2>
+        <div class="grid grid-5">
+            <div class="a"></div>
+            <div class="b"></div>
+            <div class="c"></div>
+            <div class="d"></div>
+            <div class="e"></div>
+        </div>
+    </div>
+
+    <!-- Макет 4 -->
+    <div class="layout">
+        <h2>Макет 4</h2>
+        <div class="grid grid-4">
+            <div class="a"></div>
+            <div class="b"></div>
+            <div class="c"></div>
+            <div class="d"></div>
+            <div class="e"></div>
+            <div class="f"></div>
+        </div>
+    </div>
+
+    <!-- Макет 3 -->
+    <div class="layout">
+        <h2>Макет 3</h2>
+        <div class="grid grid-3">
+            <div class="a"></div>
+            <div class="b"></div>
+            <div class="c"></div>
+            <div class="d"></div>
+            <div class="e"></div>
+            <div class="f"></div>
+        </div>
+    </div>
+
+    <!-- Макет 2 -->
+    <div class="layout">
+        <h2>Макет 2</h2>
+        <div class="grid grid-2">
+            <div class="a"></div>
+            <div class="b"></div>
+            <div class="c"></div>
+            <div class="d"></div>
+            <div class="e"></div>
+        </div>
+    </div>
+
+    <!-- Макет 1 -->
+    <div class="layout">
+        <h2>Макет 1</h2>
+        <div class="grid grid-1">
+            <div class="a"></div>
+            <div class="b"></div>
+            <div class="c"></div>
+            <div class="d"></div>
+            <div class="e"></div>
+        </div>
+    </div>
+
+</body>
+</html>
